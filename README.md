@@ -432,11 +432,8 @@ fsdproject/
 
 **Project Type**: Full Stack Development (FSD) Project  
 **Academic Year**: 2025  
-**Institution**: [Your Institution Name]
+**Institution**: [VVIT ]
 
-### Team Members
-- **Developer**: Srikanth
-- **Role**: Full Stack Developer
 
 ---
 
@@ -450,7 +447,7 @@ This project is created for educational purposes as part of a Full Stack Develop
 
 For questions, issues, or suggestions:
 - Create an issue in the repository
-- Contact: [Your Email]
+- Contact: [vishnupriyaraavi17@gmail.com]
 
 ---
 
